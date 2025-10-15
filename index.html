@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Simple Login Authentication</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container" id="register-container">
+      <div class="section">
+        <h2>Register</h2>
+        <input type="text" id="reg-username" placeholder="Username" />
+        <input type="password" id="reg-password" placeholder="Password" />
+        <button onclick="register()">Register</button>
+        <div class="message" id="register-message"></div>
+        <button onclick="showLogin()">Go to Login</button>
+      </div>
+    </div>
+    <div class="container" id="login-container" style="display: none">
+      <div class="section">
+        <h2>Login</h2>
+        <input type="text" id="login-username" placeholder="Username" />
+        <input type="password" id="login-password" placeholder="Password" />
+        <button onclick="login()">Login</button>
+        <div class="message" id="login-message"></div>
+        <button onclick="showRegister()">Go to Register</button>
+      </div>
+    </div>
+    <div class="container" id="secured-container" style="display: none">
+      <div class="secured">Welcome! You have accessed the secured page.</div>
+      <button onclick="logout()">Logout</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

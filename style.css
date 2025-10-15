@@ -1,0 +1,65 @@
+body {
+  background: linear-gradient(120deg, #232946 0%, #5f6caf 100%);
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 350px;
+  margin: 60px auto;
+  background: #eebbc3;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.18);
+  padding: 32px 28px;
+}
+h2 {
+  text-align: center;
+  color: #232946;
+  margin-bottom: 18px;
+  font-family: "Georgia", serif;
+}
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px 0;
+  border-radius: 6px;
+  border: 1px solid #232946;
+  font-size: 1em;
+  background: #f7f7f7;
+  color: #232946;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  background: #232946;
+  color: #eebbc3;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background 0.2s, color 0.2s;
+}
+button:hover {
+  background: #5f6caf;
+  color: #fff;
+}
+.message {
+  color: #d7263d;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.secured {
+  text-align: center;
+  color: #43a047;
+  font-size: 1.2em;
+  margin-top: 20px;
+}
+.section {
+  margin-bottom: 30px;
+  background: #f7f7f7;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.1);
+  padding: 20px 18px;
+}
